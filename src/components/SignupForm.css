@@ -1,0 +1,249 @@
+.signup-page-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f9fb 0%, #eef2f7 100%);
+  padding: 2rem 0;
+}
+
+.signup-container {
+  background: #FFFFFF;
+  padding: 3rem 2rem;
+  margin: 0 auto;
+  max-width: 900px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(27, 58, 87, 0.1);
+  border: 1px solid #f8f9fb;
+}
+
+.signup-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #f8f9fb;
+}
+
+.signup-header h2 {
+  color: #1B3A57;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.signup-header p {
+  color: #4A4A4A;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.signup-form {
+  padding: 0;
+}
+
+.form-section {
+  margin-bottom: 2rem;
+}
+
+.form-section h3 {
+  color: #1B3A57;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #00BCD4;
+  display: inline-block;
+}
+
+.doctor-section {
+  background: linear-gradient(135deg, #f0f8ff 0%, #e8f5f5 100%);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border-left: 4px solid #C0CA33;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #1B3A57;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #4A4A4A;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  background: #FFFFFF;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #00BCD4;
+  box-shadow: 0 0 0 3px rgba(0, 188, 212, 0.08);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.form-group select {
+  cursor: pointer;
+}
+
+/* Clean Checkbox Styling */
+.checkbox-group {
+  margin: 1.5rem 0;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin: 0;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #00BCD4;
+  flex-shrink: 0;
+}
+
+.checkbox-text {
+  font-size: 1rem;
+  line-height: 1.5;
+  padding-left: 12px;
+}
+
+.checkbox-label input[type="checkbox"]:focus {
+  outline: 2px solid #00BCD4;
+  outline-offset: 2px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #f8f9fb;
+}
+
+.form-actions .btn {
+  min-width: 120px;
+  padding: 0.875rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.form-actions .btn-secondary {
+  background: #FFFFFF;
+  color: #1B3A57;
+  border: 2px solid #1B3A57;
+  box-shadow: 0 2px 8px rgba(27, 58, 87, 0.1);
+}
+
+.form-actions .btn-secondary:hover {
+  background: #1B3A57;
+  color: #FFFFFF;
+  box-shadow: 0 4px 15px rgba(27, 58, 87, 0.3);
+  transform: translateY(-1px);
+}
+
+.form-actions .btn-secondary:active {
+  transform: translateY(0);
+}
+
+/* Required field indicator */
+.form-group label[data-required="true"]::after {
+  content: ' *';
+  color: #C0CA33;
+  font-weight: bold;
+}
+
+/* Error message styling */
+.error-message {
+  background: #FEE2E2;
+  color: #DC2626;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #DC2626;
+  font-size: 0.9rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .signup-page-container {
+    padding: 1rem 0;
+  }
+  
+  .signup-container {
+    margin: 0 1rem;
+    padding: 2rem 1.5rem;
+  }
+  
+  .signup-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+  }
+  
+  .signup-header h2 {
+    font-size: 1.8rem;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .form-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .signup-container {
+    margin: 0 0.5rem;
+    padding: 1.5rem 1rem;
+  }
+  
+  .signup-header h2 {
+    font-size: 1.6rem;
+  }
+  
+  .doctor-section {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,86 @@
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFFFFF 0%, #f8f9fb 100%);
+  color: #4A4A4A;
+}
+
+/* Global button styles */
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-primary {
+  background: #1B3A57;
+  color: white;
+  box-shadow: 0 4px 15px rgba(27, 58, 87, 0.3);
+}
+
+.btn-primary:hover {
+  background: #0f2a3f;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(27, 58, 87, 0.4);
+}
+
+.btn-secondary {
+  background: white;
+  color: #1B3A57;
+  border: 2px solid #1B3A57;
+}
+
+.btn-secondary:hover {
+  background: #1B3A57;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.btn-free {
+  background: transparent;
+  color: #00BCD4;
+  border: 2px solid #00BCD4;
+}
+
+.btn-free:hover {
+  background: #00BCD4;
+  color: white;
+}
+
+.btn-accent {
+  background: #00BCD4;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 188, 212, 0.3);
+}
+
+.btn-accent:hover {
+  background: #00acc1;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 188, 212, 0.4);
+}
+
+.btn-link {
+  background: transparent;
+  color: #00BCD4;
+  border: none;
+  text-decoration: underline;
+  padding: 8px 16px;
+}
+
+.btn-link:hover {
+  color: #00acc1;
+  text-decoration: none;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
